@@ -2,7 +2,7 @@
 Halaman ini memuat informasi mengenai segala hal yang berkaitan dengan topik EDR, mengenai isu, definisi, tautan dan best practices yang dirangkum dari diskusi dengan berbagai praktisi dan pegiat keamanan siber.
 
 Copyright  @CyberDefense community
-> DigitOktavianto, RezaWS, Firman, Tem0N, Paulus Tamba, Wahyu
+> DigitOktavianto, RezaWS, Firman, Tem0N, Paulus Tamba, Wahyu Nuryanto, Rimhot Sitorus, Denny Nugraha, Erwin Jonathan, Sida Nala
 
 ## Introduction to Endpoint Security Issues
 Sebelum membahas mengenai EDR, maka alangkah baiknya kita mengetahui permasalahan yang terjadi pada sisi endpoint, sehingga kita dapat memahami dengan jelas mengenai segala permasalahan yang mungkin terjadi pada sisi endpoint dengan demikian kita dapat menentukan langkah apa yang harus kita lakukan untuk melakukan proteksi terhadap endpoint tersebut secara efektif dan efisien. Setidaknya ada 10 (sepuluh) isu keamanan yang berkaitan dengan endpoint, yakni :
