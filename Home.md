@@ -1,1 +1,1 @@
-Welcome to the cdef-edr wiki!
+Selamat datang di halaman CDEF Community
