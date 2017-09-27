@@ -17,6 +17,8 @@ Sebelum membahas mengenai EDR, maka alangkah baiknya kita mengetahui permasalaha
 9. File Sharing Issue
 10. Administration Control
 
+## Mind Map
+![](https://github.com/cdefcomm/cdef-edr/blob/master/Endpoint%20Detection%20Response/Endpoint%20Detection%20Response%20(EDR).png)
 
 ## Ringkasan Diskusi
 1. Open Discussion, 22nd September 2017, https://pastebin.com/ytcHP0N4
