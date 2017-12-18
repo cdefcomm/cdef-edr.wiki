@@ -31,7 +31,7 @@ Langkah POC:
 6. Done
 
 Kesimpulan:
-1. Dapat secara cepat mencari dan mendapatkan hasil sesuai dengan kebutuhan. Bisa diimplementasikan untuk menjadi serach engine dengan bantuan source data pada sebuah database. ( Local maupun remote ).
+1. Dapat secara cepat mencari dan mendapatkan hasil sesuai dengan kebutuhan. Bisa diimplementasikan untuk menjadi search engine dengan bantuan source data pada sebuah database. ( Local maupun remote ).
 2. Hard to say, penyimpanan data tidak tersinkronisasi secara real time. Dan karena memang masih menggunakan database, untuk storage engine yang kami inginkan masih belum sesuai ekspektasi. Dikarenakan ketika data yang akan di index harus dimasukan ke database, akan dipengaruhi dari sessions database itu sendiri. Bisa terjadi timed out atau data gagal di insert.
 
 Mudah-mudahan bermanfaat.
