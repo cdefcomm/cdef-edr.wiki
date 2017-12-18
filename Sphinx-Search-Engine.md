@@ -17,9 +17,9 @@ Faster as in?
 1. At least on our internal benchmarks
 
 Komparasi dengan RDBMS : 
-DB table : Sphinx index
-DB rows : Sphinx documents
-DB column : Sphins fields and attributes
+* DB table : Sphinx index
+* DB rows : Sphinx documents
+* DB column : Sphins fields and attributes
 
 Langkah POC:
 1. Install Sphinx di VM
