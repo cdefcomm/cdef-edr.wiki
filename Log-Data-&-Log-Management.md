@@ -6,6 +6,8 @@ Sebuah contoh, pada sebuah web server yang dikunjungi oleh user, user akan otoma
 
 Idealnya, untuk sebuah log data harus bisa kurang lebih menjelaskan 5W1H. Namun untuk detail ( how,why ) sangat jarang ditulis dan dimasukan kedalam log. Hal ini mungkin akan kita temui untuk jenis log Debug. Atau yang jenis log yang lain dengan level verbose yang tinggi dan itu akan memberikan banyak informasi.
 
+Log management pada dasarnya dikembangkan untuk keperluan keamanan ( security ).
+
 Untuk isi dasar log itu sendiri biasanya mengandung : 
 * Waktu.
 * Sumber.
