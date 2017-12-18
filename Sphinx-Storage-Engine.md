@@ -1,4 +1,4 @@
-Sphinx adalah engine indexing data yang menggunakan bantuan ( menempel ) engine database ( Contoh : Mysql, Oracle ).
+Sphinx adalah serach engine indexing data yang di desain untuk database ( Contoh : Mysql, Oracle ).
 Kenapa menggunakan sphinx? Beberapa waktu yang lalu kami coba untuk diskusi dengan mas Digit tentang engine storage yg memudahkan pencarian data, terkompress dan mudah di manage. Lalu beberapa obrolan product XYZ sedang mendevelop dengan menggunakan Engine ini. Lalu kami coba lakukan beberapa riset mengenai Engine ini dari dokumennya maupun POC nya.
 
 Next, terus kenapa sphinx?
