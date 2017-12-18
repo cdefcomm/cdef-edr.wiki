@@ -8,13 +8,13 @@ Yaitu orang Russian yang membuat Sphinx di tahun 2001.
 
 Faster as in?
 
-10-1000x !!! faster thank MySql on fulltext
-	- Just because MySQL degrades heavily when fulltext indexes start to hit the disk
-2-3x Faster than MySql on scans
-	- On s single core
-	- Less overheads, but less dinamycs
-2-4x Faster than Lucene on fulltext
-	At least on our internal benchmarks
+* 10-1000x !!! faster thank MySql on fulltext
+1. Just because MySQL degrades heavily when fulltext indexes start to hit the disk
+* 2-3x Faster than MySql on scans
+1. On s single core
+2. Less overheads, but less dinamycs
+* 2-4x Faster than Lucene on fulltext
+1. At least on our internal benchmarks
 
 POC
 1. Install Sphinx di VM
